@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Akshada 👋
 
-<!--
-**Akshada153/Akshada153** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning React Native and building small projects to get hands-on with mobile app development.
 
-Here are some ideas to get you started:
+- 🔭 Currently building: a notes app with add, edit, and delete functionality
+- 🌱 Learning: React Native & Expo
+- 📫 Reach me at: akshadapatil153@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Project
+
+**[notes-app](https://github.com/Akshada153/notes-app)** — A notes app built with React Native and Expo. Supports adding, editing, and deleting notes.
+
+---
+
+📌 Open to React Native developer opportunities.
